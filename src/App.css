@@ -1,0 +1,63 @@
+
+/* Estilos generales */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 650px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* Titulo principal */
+h1 {
+  color: #155eaa;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+/* Datos de matricula y semestre */
+h2 {
+  color: #263b55;
+  font-size: 21px;
+}
+
+/* Tarjeta del alumno */
+.tarjeta {
+  background: white;
+  padding: 30px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  text-align: left;
+}
+
+/* Titulo de la tarjeta */
+.tarjeta h2 {
+  color: #155eaa;
+  text-align: center;
+  border-bottom: 2px solid #155eaa;
+  padding-bottom: 15px;
+}
+
+/* Informacion del alumno */
+.tarjeta p {
+  font-size: 17px;
+  color: #333;
+  margin: 15px 0;
+}
+
+/* Adaptacion para celulares */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .tarjeta {
+    padding: 20px;
+  }
+}
